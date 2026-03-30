@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adrien Lepere</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <span class="logo">dev.profile</span>
+      <nav>
+        <a href="#about">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-label">Étudiant·e en développement</p>
+        <h1 class="hero-title">
+          Bonjour, je suis<br/>
+          <em>Adrien Lepere</em>
+        </h1>
+        <p class="hero-sub">Je construis des choses pour le web — avec curiosité, code et café.</p>
+        <a href="#about" class="btn">En savoir plus ↓</a>
+      </div>
+      <div class="hero-deco">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="t-green">$</span> whoami</p>
+            <p class="t-white">Adrien Lepere</p>
+            <p><span class="t-green">$</span> status</p>
+            <p class="t-white">En apprentissage continu <span class="cursor">_</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="about-image-wrap">
+          <div class="about-img-placeholder">
+            <img src="images/profile-picture.png" alt="Photo de profil" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-fallback">
+              <span>Votre<br/>Photo</span>
+            </div>
+          </div>
+          <div class="about-badge">
+            <span>Open to<br/>opportunities</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-tag">// à propos de moi</span>
+          <h2 class="section-title">Qui suis-je ?</h2>
+          <p>Je suis <strong>Adrien Lepere</strong>, étudiant·e passionné·e par le développement web. J'apprends à coder et j'aime transformer des idées en interfaces.</p>
+          <p>En dehors du code, j'aime <strong>[vos passions]</strong>, explorer de nouvelles technologies et contribuer à des projets intéressants.</p>
+          <p>Actuellement en formation, je cherche à développer mes compétences et à rencontrer des gens de la communauté.</p>
+
+          <ul class="about-facts">
+            <li><span class="fact-icon">📍</span> <span>Votre ville, France</span></li>
+            <li><span class="fact-icon">🎓</span> <span>Votre école / formation</span></li>
+            <li><span class="fact-icon">💼</span> <span>Disponible pour stage / alternance</span></li>
+            <li><span class="fact-icon">✉️</span> <span>votre@email.com</span></li>
+          </ul>
+
+          <div class="about-links">
+            <a href="#" class="btn-outline">GitHub</a>
+            <a href="#" class="btn-outline">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Fait avec <span class="heart">♥</span> et beaucoup de café — <strong>Adrien Lepere</strong> &copy; 2025</p>
+  </footer>
+
+</body>
+</html>
